@@ -7,13 +7,13 @@
 
 :root {
   color-scheme: light;
-  --paper: #fbfcfa;
-  --ink: #172620;
-  --muted: #46564f;
-  --line: #cdd8d1;
-  --control: #788b80;
-  --forest: #175441;
-  --tint: #e8f1eb;
+  --paper: #fff9f1;
+  --ink: #37253e;
+  --muted: #60475f;
+  --line: #dfc5cc;
+  --control: #88718b;
+  --forest: #622775;
+  --tint: #f2e3f7;
   --sm: .875rem;
   --body: 1rem;
   --heading: 1.375rem;
@@ -39,10 +39,10 @@ a:hover { text-decoration-thickness: .14em; }
   white-space: nowrap;
 }
 .skip:focus { position: absolute; z-index: 1; background: white; padding: .5rem; }
-.masthead { border-bottom: 1px solid var(--line); background: #f0f5ef; }
+.masthead { border-bottom: 1px solid var(--line); background: #f8eadc; }
 .bar, .footer { display: flex; justify-content: space-between; align-items: center; gap: .75rem 1.5rem; flex-wrap: wrap; padding-block: 1rem; }
 .brand { display: inline-flex; gap: .65rem; align-items: center; font-size: 1.125rem; font-weight: 790; text-decoration: none; }
-.mark { width: 17px; height: 17px; border: 2px solid currentColor; border-radius: 50%; box-shadow: inset 0 0 0 3px #f0f5ef; background: currentColor; }
+.mark { width: 17px; height: 17px; border: 2px solid currentColor; border-radius: 50%; box-shadow: inset 0 0 0 3px #f8eadc; background: currentColor; }
 nav { display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; font-size: var(--sm); }
 .intro { padding-block: clamp(2.1rem, 5vw, 4.25rem) 2rem; }
 h1 { margin: 0; font-size: clamp(2.6rem, 7vw, 5rem); letter-spacing: -.052em; line-height: 1.03; font-weight: 790; }
@@ -77,11 +77,11 @@ form button { margin-top: .65rem; justify-self: start; color: var(--forest); }
 .results { min-width: 0; }
 #status { color: var(--muted); font-size: var(--sm); margin: 1.25rem 0 .75rem; }
 .entry { --accent: var(--forest); border-block-start: 1px solid var(--line); }
-.entry summary { display: block; cursor: pointer; position: relative; padding: 1rem 2.35rem 1rem .85rem; border-inline-start: 4px solid var(--accent); }
-.entry summary::-webkit-details-marker { display: none; }
-.entry summary::after { content: '+'; position: absolute; inset: .85rem .75rem auto auto; font-size: var(--heading); color: var(--accent); }
-.entry[open] summary::after { content: '−'; }
-.entry summary:hover, .entry[open] summary { background: color-mix(in srgb, var(--accent) 6%, white); }
+.entry > summary { display: block; cursor: pointer; position: relative; padding: 1rem 2.35rem 1rem .85rem; border-inline-start: 4px solid var(--accent); }
+.entry > summary::-webkit-details-marker { display: none; }
+.entry > summary::after { content: '+'; position: absolute; inset: .85rem .75rem auto auto; font-size: var(--heading); color: var(--accent); }
+.entry[open] > summary::after { content: '−'; }
+.entry > summary:hover, .entry[open] > summary { background: color-mix(in srgb, var(--accent) 6%, white); }
 .entry-title { display: block; font-size: var(--heading); line-height: 1.35; letter-spacing: -.025em; font-weight: 690; }
 .entry-meta { display: flex; flex-wrap: wrap; gap: .15rem 1rem; color: var(--accent); font-size: var(--sm); font-weight: 650; margin-top: .25rem; }
 .entry-body { padding: .45rem 1rem 1.25rem; overflow-wrap: anywhere; }
@@ -92,7 +92,7 @@ form button { margin-top: .65rem; justify-self: start; color: var(--forest); }
 .reading { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid var(--line); }
 .context-entry { padding-block: .55rem; border-top: 1px solid var(--line); }
 .context-entry summary { cursor: pointer; font-weight: 680; padding: .4rem 0; }
-footer { margin-top: 2rem; border-top: 1px solid var(--line); background: #f0f5ef; font-size: var(--sm); }
+footer { margin-top: 2rem; border-top: 1px solid var(--line); background: #f8eadc; font-size: var(--sm); }
 
 @media (max-width: 720px) {
   .wrap { width: calc(100% - 1.75rem); }
@@ -132,3 +132,20 @@ footer { margin-top: 2rem; border-top: 1px solid var(--line); background: #f0f5e
   .mapping th, .mapping td { padding-inline: .25rem; }
 }
 .intro h1 { text-wrap: balance; }
+
+/* Taller: superfícies càlides i fitxes manipulables. */
+.masthead { border-bottom: 0; }
+.mark { width: 18px; height: 18px; border: 0; border-radius: 6px 6px 2px 6px; background: #ba703b; box-shadow: inset 0 0 0 3px #f8eadc; }
+.intro { margin-block: 1.2rem; background: #f8eadc; border-radius: 1.65rem; padding: clamp(1.35rem, 3vw, 2.8rem); }
+h1 { font-size: clamp(2.2rem, 6vw, 4.5rem); letter-spacing: -.045em; overflow-wrap: anywhere; }
+.views { border: 0; padding: 0; }
+.views span { border-radius: 1.25rem; background: #fffaf5; }
+select, input[type="search"], button { border-radius: .85rem; }
+#entries { display: grid; gap: .8rem; }
+.entry { min-width: 0; border: 1px solid var(--line); border-radius: 1rem; background: #fffdfa; }
+.entry > summary { border-inline-start: 0; border-top: 4px solid var(--accent); border-radius: .95rem .95rem 0 0; padding-inline-start: 1rem; }
+.entry[open] { grid-column: 1 / -1; }
+.entry-meta { gap: .15rem .65rem; }
+.reading { border-top-style: dashed; }
+.mapping thead th { background: #f8eadc; }
+@media (min-width: 960px) { #entries { grid-template-columns: repeat(2, minmax(0, 1fr)); } #entries > .glossary { grid-column: 1 / -1; } }
