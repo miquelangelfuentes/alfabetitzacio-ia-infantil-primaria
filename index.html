@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="ca">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Deu activitats d’alfabetització en IA per a I5 i primària, amb orientacions curriculars per a Catalunya.">
+  <title>Alfabetització en IA a infantil i primària</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="assets/activitats.js"></script>
+  <script defer src="assets/glossari.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#contingut">Aneu al contingut</a>
+  <header class="masthead">
+    <div class="wrap bar">
+      <a class="brand" href="index.html"><span class="mark" aria-hidden="true"></span> Catàleg docent</a>
+      <nav aria-label="Navegació principal">
+        <a href="#cataleg">Catàleg</a>
+        <a href="correspondencies.html">Correspondències curriculars</a>
+        <a href="#credits">Fonts i crèdits</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap" id="contingut" tabindex="-1">
+    <section class="intro" aria-labelledby="titular">
+      <h1 id="titular">Alfabetització en IA a infantil i primària</h1>
+      <p>Deu activitats d’ISTE+ASCD adaptades per a I5 i primària, amb materials de suport, un glossari i orientacions per al currículum català.</p>
+    </section>
+    <section id="cataleg" aria-labelledby="cataleg-titol">
+      <h2 id="cataleg-titol" class="sr-only">Catàleg</h2>
+      <fieldset id="views" class="views">
+        <legend class="sr-only">Tipus de recurs</legend>
+        <label><input type="radio" name="vista" value="activitats" checked><span>Activitats</span></label>
+        <label><input type="radio" name="vista" value="materials"><span>Materials</span></label>
+        <label><input type="radio" name="vista" value="glossari"><span>Glossari</span></label>
+      </fieldset>
+      <div class="library">
+        <aside aria-labelledby="filtres-titol">
+          <h3 id="filtres-titol">Filtres</h3>
+          <form id="filters" role="search" aria-label="Cerca de recursos">
+            <div id="field-query" class="filter-field">
+              <label for="query">Cerca per títol, tema o codi</label>
+              <input id="query" type="search" placeholder="p. ex., biaix" autocomplete="off">
+            </div>
+            <div id="field-stage" class="filter-field">
+              <label for="stage">Tram recomanat</label><select id="stage"></select>
+            </div>
+            <div id="field-theme" class="filter-field">
+              <label for="theme">Tema</label><select id="theme"></select>
+            </div>
+            <div id="field-mode" class="filter-field">
+              <label for="mode">Modalitat</label><select id="mode"></select>
+            </div>
+            <button type="reset">Esborreu els filtres</button>
+          </form>
+        </aside>
+        <div class="results">
+          <p role="status" id="status"></p>
+          <div id="entries"></div>
+        </div>
+      </div>
+      <noscript><p>Activeu el JavaScript per consultar els filtres. També podeu consultar el PDF original a les fonts.</p></noscript>
+    </section>
+    <section class="reading" id="credits" aria-labelledby="credits-titol">
+      <h2 id="credits-titol">Fonts i crèdits</h2>
+      <p>Adaptació web en català de <cite lang="en">AI Literacy in the Early Learning Classroom: A Guide for Educators</cite>, ISTE+ASCD, 2026. Cada fitxa indica l’autoria de l’activitat de partida i enllaça a les pàgines del document.</p>
+      <p>Les fitxes són adaptacions didàctiques de les deu lliçons. Inclouen un resum, una seqüència d’aula, exemples de materials i propostes d’avaluació. El PDF recull el guió complet de cada lliçó i els materials complementaris que referencia la guia.</p>
+      <ul>
+        <li><a href="assets/AI_Literacy_Early_Learning_Classroom.pdf" hreflang="en">Guia original (PDF en anglès)</a></li>
+        <li><a href="https://creativecommons.org/licenses/by/4.0/deed.ca">Contingut i adaptació sota CC BY 4.0</a></li>
+        <li><a href="LICENSE.txt">Codi sota llicència MIT</a>. <a href="fonts/OFL.txt">Inter, de Rasmus Andersson, sota SIL OFL 1.1</a>.</li>
+      </ul>
+      <h3>Ús d’IA i revisió</h3>
+      <p>S’ha fet servir IA per redactar l’adaptació a partir de la guia, revisar la llengua, proposar les correspondències i implementar el web. S’han contrastat els títols, l’autoria, les pàgines i les seqüències didàctiques. L’adaptació està pendent de validació humana.</p>
+      <h3>Privadesa</h3>
+      <p>La cerca i els filtres funcionen al navegador. El catàleg no demana dades personals ni incorpora analítica. Els enllaços externs s’obren quan se segueixen.</p>
+    </section>
+  </main>
+  <footer><div class="wrap footer">Alfabetització en IA <a href="#contingut">Torneu a dalt ↑</a></div></footer>
+</body>
+</html>
