@@ -154,7 +154,7 @@ const activitats = [
     autor: "Kim Vlasblom", inici: 63, fi: 68, durada: "45 min", mode: "Materials preparats o demostració",
     resum: "L’alumnat revisa un esborrany i hi introdueix canvis que milloren la coherència i l’expressió.",
     objectiu: "Justificar una revisió pròpia i explicar quina part del procés s’ha fet amb suport d’IA.",
-    materials: "Prepareu mitjos fulls, un esborrany amb errors intencionats i una pauta d’edició. Si feu una demostració, l’eina la maneja el docent.",
+    materials: "Prepareu mitjos fulls, un esborrany amb errors intencionats i una pauta d’edició. Si feu una demostració, feu servir l’eina vosaltres.",
     passos: [
       "En parelles, dibuixeu mig dibuix i intercanvieu-lo perquè algú altre el completi. Compartiu quins canvis hi ha aportat cada persona.",
       "Prepareu una indicació col·lectiva per generar un relat breu o repartiu un esborrany previ. En parelles, localitzeu un problema de coherència o un passatge amb vocabulari poc precís.",
