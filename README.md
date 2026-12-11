@@ -24,6 +24,6 @@ El web no demana identificació, no desa cerques i no incorpora analítica. La t
 
 ## Autoria i llicències
 
-Guia original © 2026 ISTE+ASCD, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.ca). Les fitxes indiquen el nom de qui va redactar cada lliçó. Adaptació web en català preparada per a Miquel Àngel Fuentes sota CC BY 4.0. Codi sota [MIT](LICENSE.txt). Inter, de Rasmus Andersson, sota [SIL OFL 1.1](fonts/OFL.txt).
+Guia original © 2026 ISTE+ASCD, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.ca). Les fitxes indiquen el nom de qui va redactar cada lliçó. Adaptació web en català sota CC BY 4.0. Codi sota [MIT](LICENSE.txt). Inter, de Rasmus Andersson, sota [SIL OFL 1.1](fonts/OFL.txt).
 
 La IA ha ajudat a sintetitzar la guia, redactar l’adaptació i construir el web. S’han contrastat les fitxes amb les lliçons de partida i s’han verificat les relacions entre activitats, pàgines i correspondències. Queda pendent la validació humana didàctica i lingüística.
