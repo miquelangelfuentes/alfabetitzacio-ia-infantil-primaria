@@ -1,4 +1,4 @@
-# Alfabetització en IA a infantil i primària
+# Primers passos en l’alfabetització en IA
 
 Catàleg en català de les deu lliçons d’*AI Literacy in the Early Learning Classroom: A Guide for Educators* (ISTE+ASCD, 2026). Inclou materials de suport, un glossari i correspondències curriculars orientatives per a Catalunya.
 
