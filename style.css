@@ -42,7 +42,7 @@ a:hover { text-decoration-thickness: .14em; }
 .masthead { border-bottom: 1px solid var(--line); background: #fff0e4; }
 .bar, .footer { display: flex; justify-content: space-between; align-items: center; gap: .75rem 1.5rem; flex-wrap: wrap; padding-block: 1rem; }
 .brand { display: inline-flex; gap: .65rem; align-items: center; font-size: 1.125rem; font-weight: 790; text-decoration: none; }
-.mark { width: 17px; height: 17px; border: 2px solid currentColor; border-radius: 50%; box-shadow: inset 0 0 0 3px #fff0e4; background: currentColor; }
+
 nav { display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; font-size: var(--sm); }
 .intro { padding-block: clamp(2.1rem, 5vw, 4.25rem) 2rem; }
 h1 { margin: 0; font-size: clamp(2.6rem, 7vw, 5rem); letter-spacing: -.052em; line-height: 1.03; font-weight: 790; }
@@ -135,7 +135,7 @@ footer { margin-top: 2rem; border-top: 1px solid var(--line); background: #fff0e
 
 /* Taller: superfícies càlides i fitxes manipulables. */
 .masthead { border-bottom: 0; }
-.mark { width: 18px; height: 18px; border: 0; border-radius: 6px 6px 2px 6px; background: #a44b21; box-shadow: inset 0 0 0 3px #fff0e4; }
+
 .intro { margin-block: 1.2rem; background: #fff0e4; border-radius: 1.65rem; padding: clamp(1.35rem, 3vw, 2.8rem); }
 h1 { font-size: clamp(2.2rem, 6vw, 4.5rem); letter-spacing: -.045em; overflow-wrap: anywhere; }
 .views { border: 0; padding: 0; }
@@ -158,5 +158,9 @@ select, input[type="search"], button { border-radius: .85rem; }
 
 /* Identitat del projecte */
 .intro .project-source { margin: 0 0 .65rem; font-size: var(--sm); font-weight: 680; color: #803a1c; }
-.mark { flex: 0 0 25px; width: 25px; height: 25px; border: 0; border-radius: 0; box-shadow: none; background: url("favicon.svg") center / contain no-repeat; }
+
 .intro h1 { overflow-wrap: anywhere; }
+
+/* Icones Lucide (ISC/MIT). */
+.brand-icon { width: 1.5rem; height: 1.5rem; flex: 0 0 1.5rem; display: block; }
+.footer-icon { width: 1rem; height: 1rem; vertical-align: -.15em; }
