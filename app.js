@@ -69,7 +69,7 @@ function card(item, material = false) {
   const list = element("dl");
   if (material) {
     field(list, "Proposta de fitxa", item.material);
-    field(list, "Activitat relacionada", link(`Obriu ${item.id}`, `#fitxa=${item.id}`));
+    field(list, "Proposta relacionada", link(`Obriu ${item.id}`, `#fitxa=${item.id}`));
   } else {
     body.append(element("p", item.resum));
     field(list, "Durada", item.durada);
@@ -84,7 +84,7 @@ function card(item, material = false) {
     field(list, "Material de suport", link("Obriu la proposta de fitxa", `#fitxa=${key}-M`));
   }
   const position = Number(item.id.slice(-2));
-  field(list, "Autoria de la lliçó de partida", `${item.autor} - ${item.tram === "inici" ? "K–2" : "3–5"}, lliçó ${position}`);
+  field(list, "Autoria de la proposta original", `${item.autor} - ${item.tram === "inici" ? "K–2" : "3–5"}, proposta ${position}`);
   field(list, "Font", source(item.inici, item.fi));
   field(list, "Enllaç directe", link(`Obriu ${key}`, `#fitxa=${key}`));
   body.append(list);
@@ -117,7 +117,7 @@ function render() {
     && (!tema.value || item.tema === tema.value) && (!modalitat.value || item.mode === modalitat.value)
     && visible(`${item.search} ${normalized(item.id)}-m ${normalized(item.material.join(" "))}`));
   results.replaceChildren(...shown.map(item => card(item, material)));
-  const label = material ? (shown.length === 1 ? "material" : "materials") : (shown.length === 1 ? "activitat" : "activitats");
+  const label = material ? (shown.length === 1 ? "material" : "materials") : (shown.length === 1 ? "proposta didàctica" : "propostes didàctiques");
   get("status").textContent = shown.length ? `${shown.length} ${label}` : "Cap resultat. Proveu una altra cerca o esborreu els filtres.";
 }
 
